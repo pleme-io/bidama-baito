@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "bluefile_b3": "b3:374fae1aef70e55ea439e711e204ff80146d7394b3dead805c7bdc1c3f7600fb",
+  "bluefile_b3": "b3:af3b2260c960294959a9488aa52f56be9946c9b63210f810ad3a02ae01c1721d",
   "manifest": {
     "schema": 1,
     "name": "bidama-baito",
@@ -19,7 +19,8 @@
         "inputs": [
           "bidamas",
           "heni"
-        ]
+        ],
+        "stage": "ci"
       }
     },
     "apps": {},
